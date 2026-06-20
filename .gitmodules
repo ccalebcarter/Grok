@@ -1,0 +1,3 @@
+[submodule "skills/purria-skills"]
+	path = skills/purria-skills
+	url = https://github.com/ccalebcarter/purria-skills.git
